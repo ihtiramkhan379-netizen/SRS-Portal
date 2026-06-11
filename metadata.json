@@ -1,0 +1,6 @@
+{
+  "name": "Gomal GMC Annual Research Day 26",
+  "description": "Vibrant, highly animated single-page web portal for the Annual Research Day 26 hosted by the Student Research Society at Gomal Medical College.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
